@@ -1,0 +1,17 @@
+{
+  "name": "clueout",
+  "version": "1.0.0",
+  "description": "Office party game: find the hidden odd one out",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-force-exit"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}
